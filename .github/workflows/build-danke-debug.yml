@@ -1,0 +1,31 @@
+name: Build - Danke IMAP Debug APK
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-debug:
+    name: Build Danke IMAP foss debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout the repo
+        uses: actions/checkout@v4
+
+      - name: Setup Gradle environment
+        uses: ./.github/actions/setup-gradle
+        with:
+          write-cache: 'true'
+
+      - name: Build foss debug APK
+        run: ./gradlew :app-thunderbird:assembleFossDebug -Pminify=false
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: danke-imap-foss-debug-apk
+          path: app-thunderbird/build/outputs/apk/foss/debug/*.apk
+          if-no-files-found: error
