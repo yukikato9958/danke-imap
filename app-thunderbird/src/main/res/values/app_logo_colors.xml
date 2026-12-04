@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Danke IMAP brand teal, overrides the Thunderbird light blue from the theme module. -->
+    <color name="launcher_icon_background">#0B4F4A</color>
+</resources>

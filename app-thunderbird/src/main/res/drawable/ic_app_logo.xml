@@ -1,0 +1,44 @@
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024"
+    >
+    <!-- Danke IMAP logo: white envelope on transparent (adaptive-icon background
+         color provides the teal), flap diagonals form a "D" in the center,
+         orange dot as the seal. Approved design, 2026-12-05. -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M176,300 L848,300 C883,300 912,329 912,364 L912,724 C912,759 883,788 848,788 L176,788 C141,788 112,759 112,724 L112,364 C112,329 141,300 176,300 Z"
+        />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M136,334 L448,562"
+        android:strokeWidth="40"
+        android:strokeColor="#0B4F4A"
+        android:strokeLineCap="round"
+        />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M888,334 L672,562"
+        android:strokeWidth="40"
+        android:strokeColor="#0B4F4A"
+        android:strokeLineCap="round"
+        />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M452,336 L580,336 C668,336 736,402 736,484 C736,566 668,632 580,632 L452,632 Z"
+        android:strokeWidth="40"
+        android:strokeColor="#0B4F4A"
+        android:strokeLineJoin="round"
+        />
+    <path
+        android:fillColor="#0B4F4A"
+        android:pathData="M506,402 L572,402 C620,402 652,436 652,484 C652,532 620,566 572,566 L506,566 Z"
+        />
+    <path
+        android:fillColor="#F49C3D"
+        android:pathData="M512,640 C532,640 548,656 548,676 C548,696 532,712 512,712 C492,712 476,696 476,676 C476,656 492,640 512,640 Z"
+        />
+</vector>
