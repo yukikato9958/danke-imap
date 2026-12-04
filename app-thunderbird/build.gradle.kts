@@ -20,7 +20,7 @@ android {
         versionCode = 4
         versionName = "28.0"
 
-        buildConfigField("String", "CLIENT_INFO_APP_NAME", "\"Thunderbird for Android\"")
+        buildConfigField("String", "CLIENT_INFO_APP_NAME", "\"Danke IMAP\"")
     }
 
     androidResources {
