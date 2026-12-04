@@ -9,7 +9,7 @@
 if [ -z "$1" ]; then
     echo "Error: Package name required."
     echo "Usage: ./app_cycler.sh <package_name> [iterations] [load_wait_seconds]"
-    echo "Example: ./app_cycler.sh net.thunderbird.android 10 5"
+    echo "Example: ./app_cycler.sh app.danke.imap 10 5"
     exit 1
 fi
 

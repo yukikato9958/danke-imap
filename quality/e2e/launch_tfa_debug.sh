@@ -9,5 +9,5 @@
 #   ./launch_tfa_debug.sh --real test scenarios/init_with_account.yml
 #   ./launch_tfa_debug.sh --real --email you@example.com test scenarios/init_with_account.yml
 
-export MAESTRO_APP_ID="net.thunderbird.android.debug"
+export MAESTRO_APP_ID="app.danke.imap.debug"
 source "$(dirname "$0")/scripts/maestro_launcher.sh" "$@"

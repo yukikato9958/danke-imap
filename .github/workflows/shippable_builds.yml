@@ -802,9 +802,9 @@ jobs:
 
             # Unfortunately no application label in the bundle
             case "$APPLICATION_ID" in
-              net.thunderbird.android) APPLICATION_LABEL="Thunderbird" ;;
-              net.thunderbird.android.beta) APPLICATION_LABEL="Thunderbird Beta" ;;
-              net.thunderbird.android.daily) APPLICATION_LABEL="Thunderbird Daily" ;;
+              app.danke.imap) APPLICATION_LABEL="Danke IMAP" ;;
+              app.danke.imap.beta) APPLICATION_LABEL="Danke IMAP Beta" ;;
+              app.danke.imap.daily) APPLICATION_LABEL="Danke IMAP Daily" ;;
               com.fsck.k9) APPLICATION_LABEL="K-9 Mail" ;;
             esac
           fi

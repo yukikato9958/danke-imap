@@ -14,8 +14,8 @@ android {
     namespace = "net.thunderbird.android"
 
     defaultConfig {
-        applicationId = "net.thunderbird.android"
-        testApplicationId = "net.thunderbird.android.tests"
+        applicationId = "app.danke.imap"
+        testApplicationId = "app.danke.imap.tests"
 
         versionCode = 4
         versionName = "28.0"
