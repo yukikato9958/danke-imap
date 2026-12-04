@@ -1,0 +1,15 @@
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024"
+    >
+    <!-- Monochrome variant of the Danke IMAP logo: envelope silhouette with a
+         flap notch cut out (evenOdd). -->
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M176,300 L848,300 C883,300 912,329 912,364 L912,724 C912,759 883,788 848,788 L176,788 C141,788 112,759 112,724 L112,364 C112,329 141,300 176,300 Z M176,352 L512,606 L848,352 L848,312 L512,540 L176,312 Z"
+        />
+</vector>
